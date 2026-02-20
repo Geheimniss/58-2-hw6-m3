@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор возраста</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="app">
+            <h2>Калькулятор возраста</h2>
+
+            <div class="row">
+                <h3 for="birthDate">Дата рождения</h3>
+                <input id="birthDate" type="date" />
+            </div>
+
+            <button id="calcBtn" type="button">Рассчитать</button>
+
+            <p id="result">Введите дату и нажмите «Рассчитать».</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
